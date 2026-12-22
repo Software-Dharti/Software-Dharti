@@ -19,6 +19,5 @@ In-house web applications for **Dharti Dredging & Infrastructure Ltd**. They cov
 
 | Developer | GitHub | Period |
 |---|---|---|
-| Shashank Singh Parihar | [@ShashankSP233](https://github.com/ShashankSP233) | Aug 2026 – Dec 2026 |
+| Shashank Singh Parihar | [@ShashankSP233](https://github.com/ShashankSP233) | Aug 2026 – till date |
 
-To date, Shashank Singh Parihar is the only developer of these applications.
